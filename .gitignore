@@ -1,0 +1,19 @@
+# Root — version control ignores
+.env
+*.env.local
+node_modules/
+.next/
+dist/
+*.log
+
+# Backend local artifacts
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/public/qr/*
+!backend/public/qr/.gitkeep
+backend/src/request_log.txt
+
+# Frontend local env
+frontend/.env.local
+frontend/.env.production
